@@ -3,15 +3,20 @@ This is a collaboration space for bringing Deurdu.de to life (a multilingual blo
 # Comparison of front-end technologies
 
 This section compares React JS and Angular as front-end technologies in terms of their suitability for the website design.
+Tracked by: https://github.com/fsheikh/sample_code/issues/1
 
 # Comparison of back-end technologies
 
 This section compares various code management systems like WordPress or Drupal in terms of their suitability for website design.
+https://github.com/fsheikh/sample_code/issues/2
 
 # Front and back-end integration
 
-This section is meant to cover details for how front and back-ends will be interconnected including API management. 
+This section is meant to cover details for how front and back-ends will be interconnected including API management.
+
+Issue: TBD
 
 # Wireframes for information flow and UI transitions
 
 Wireframes demonstrating the look and feel of website would be documented here.
+https://github.com/fsheikh/sample_code/issues/3
