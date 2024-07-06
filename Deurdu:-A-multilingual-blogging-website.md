@@ -1,4 +1,4 @@
-This is a collaboration space for bringing Deurdu.de to life (a multilingual blog in English, Urdu and Deutsch). The blog shall share content in multiple languages covering ares like music, literature, culture and technology.
+This is a collaboration space for bringing Deurdu.de to life (a multilingual blog in English, Urdu and Deutsch). The blog shall share content in multiple languages covering ares like music, literature, culture and technology. Requirements are documented [here](https://docs.google.com/document/d/1CsJcMMv1WLYJcPyZqxisASrm4pRdZlaY3lMj_u7jhOY)
 
 ## Comparison of front-end technologies
 
