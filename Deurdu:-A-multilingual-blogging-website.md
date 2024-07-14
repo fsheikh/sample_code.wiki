@@ -20,3 +20,6 @@ Tracking issue: TBD
 
 Wireframes demonstrating the look and feel of website would be documented here.
 Tracking [issue](https://github.com/fsheikh/sample_code/issues/3)
+
+### Title page
+![deurdue_title_mockups](https://github.com/user-attachments/assets/0a828747-2f7a-48b2-b0ff-428b6a5a5fdd)
